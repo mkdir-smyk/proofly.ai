@@ -1,4 +1,4 @@
-# ShopSense frontend
+# ShopSense
 
 The ShopSense web app: the request box, "what we understood", the criteria, the interview, the brief, live research,
 the results with their sources and comparison, sign-in, saved searches and share links. Yash Patel and Manu Pardhan built it in a prototype builder, and it was imported here as FE-0. Why this stack:
